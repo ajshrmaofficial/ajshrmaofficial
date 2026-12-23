@@ -9,7 +9,7 @@ I work at [To The New](https://www.tothenew.com), spanning the JS and native (An
 - **[HackerBuzz](https://github.com/ajshrmaofficial/HackerBuzz)**: a Hacker News mobile client with bookmarks and an in-app browser. Expo, React Native, TanStack Query.
 - **[Guftgu](https://github.com/ajshrmaofficial/Guftgu)**: an offline-first chat app. React Native, WatermelonDB, Node.js, MongoDB. Backend currently offline.
 - **[PostBuddy](https://github.com/ajshrmaofficial/PostBuddy)**: a Reddit-style app secured with Supabase Auth and row-level security. Backend currently offline.
-- **[Dear Diary](https://github.com/ajshrmaofficial/The-Dear-Diary)**: A simple diary management project using C with GTK for GUI.
+- **[ISO BMFF Parser](https://github.com/ajshrmaofficial/iso-bmff-parser)**: A small command-line tool, written in Go, that inspects the box structure of ISO Base Media File Format files (MP4, MOV, M4A, …).
 
 ## Tech
 
